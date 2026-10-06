@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
-import { motion } from "framer-motion";
+import { motion, type Variants } from "framer-motion";
 import { useLenis } from "lenis/react";
 
 const words = [
