@@ -1,7 +1,5 @@
-import RevealOnScroll from "@/components/animation/reveal-on-scroll";
 import { SplitLines } from "@/components/animation/split-lines";
 import WideningImage from "@/components/animation/widening-image";
-import WideningSection from "@/components/animation/widening-section";
 import { Container } from "@/components/layout/container";
 import { Section } from "@/components/layout/section";
 import { SkillsCard } from "@/components/card/skills-card";

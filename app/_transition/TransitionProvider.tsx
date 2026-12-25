@@ -4,14 +4,13 @@ import {
   createContext,
   useContext,
   useRef,
-  useState,
   useCallback,
-  useEffect,
   useLayoutEffect,
 } from "react";
 import { createPortal } from "react-dom";
 import { useRouter, usePathname } from "next/navigation";
 import gsap from "gsap";
+import { useMounted } from "@/app/hooks/use-mounted";
 
 const DUR = 0.8;
 const CURVE_HEIGHT = 120;
@@ -44,11 +43,7 @@ export function TransitionProvider({
   const textRef = useRef<HTMLSpanElement>(null);
   const isEntering = useRef(false);
   const busy = useRef(false);
-  const [mounted, setMounted] = useState(false);
-
-  useEffect(() => {
-    setMounted(true);
-  }, []);
+  const mounted = useMounted();
 
   useLayoutEffect(() => {
     const el = overlayRef.current;
