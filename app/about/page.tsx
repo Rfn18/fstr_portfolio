@@ -6,6 +6,9 @@ import { SkillsCard } from "@/components/card/skills-card";
 import { TechnologyCard } from "@/components/card/technology-card";
 import type { TechnologyProps } from "@/props";
 import Image from "next/image";
+import { BreadcrumbSchema, ServiceSchema } from "@/lib/structured-data";
+
+export { metadata } from "./metadata";
 
 const GUTTER = "max-w-8xl px-6 md:px-8 lg:px-10";
 
@@ -64,6 +67,16 @@ const technologies: TechnologyProps[] = [
 export default function About() {
   return (
     <>
+      <BreadcrumbSchema
+        items={[
+          { name: "Home", url: "https://fstrzcode.my.id" },
+          { name: "About", url: "https://fstrzcode.my.id/about" },
+        ]}
+      />
+      <ServiceSchema
+        name="Full-Stack Development"
+        description="Building web applications with modern frontend and backend technologies, from intuitive interfaces to robust APIs and database systems."
+      />
       <Section className="pt-24 pb-6 sm:pt-0 sm:pb-8 md:pt-0 md:pb-8 lg:pt-8 lg:pb-10">
         <Container className={GUTTER}>
           <SplitLines
@@ -100,7 +113,7 @@ export default function About() {
             >
               <Image
                 src="/images/me-almet1.jpg"
-                alt="Fasterino"
+                alt="Fasterino Rafael Vabiansyah - Full-stack Developer & Software Engineer"
                 fill
                 sizes="(min-width: 1280px) 600px, (min-width: 768px) 45vw, 100vw"
                 className="object-cover object-top"

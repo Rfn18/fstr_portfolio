@@ -12,6 +12,7 @@ import WideningSection from "@/components/animation/widening-section";
 import { useScrollTheme } from "@/hooks/use-scroll-theme";
 import { Project } from "@/data/projects";
 import { cn } from "@/lib/utils";
+import { CreativeWorkSchema, BreadcrumbSchema } from "@/lib/structured-data";
 
 const PILL_CLASS =
   "rounded-full bg-black px-3 py-1.5 text-xs font-medium text-white dark:bg-white dark:text-black hover:opacity-80 transition-opacity sm:px-4 sm:py-2 sm:text-sm";
@@ -39,6 +40,24 @@ export function ProjectDetail({ showcase }: ProjectDetailProps) {
 
   return (
     <Section className="py-0 md:py-0 lg:py-0">
+      <CreativeWorkSchema
+        title={showcase.title}
+        description={showcase.desc}
+        image={showcase.images.main}
+        slug={showcase.slug}
+        techStack={showcase.techStack}
+        category={showcase.category}
+      />
+      <BreadcrumbSchema
+        items={[
+          { name: "Home", url: "https://fstrzcode.my.id" },
+          { name: "Works", url: "https://fstrzcode.my.id/works" },
+          {
+            name: showcase.title,
+            url: `https://fstrzcode.my.id/project/${showcase.slug}`,
+          },
+        ]}
+      />
       <Container className="px-0 md:px-0 lg:px-0">
         {/* Hero */}
         <div
