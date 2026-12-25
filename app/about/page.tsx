@@ -69,8 +69,8 @@ export default function About() {
     <>
       <BreadcrumbSchema
         items={[
-          { name: "Home", url: "https://fstrzcode.my.id" },
-          { name: "About", url: "https://fstrzcode.my.id/about" },
+          { name: "Home", url: "https://www.fstrzcode.my.id" },
+          { name: "About", url: "https://www.fstrzcode.my.id/about" },
         ]}
       />
       <ServiceSchema

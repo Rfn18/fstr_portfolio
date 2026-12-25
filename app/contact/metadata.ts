@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     title: "Hubungi Kami - Jasa Pembuatan Website Profesional",
     description:
       "Hubungi FstrzCode untuk konsultasi jasa pembuatan website profesional untuk bisnis Anda.",
-    url: "https://fstrzcode.my.id/contact",
+    url: "https://www.fstrzcode.my.id/contact",
     type: "website",
   },
   twitter: {
@@ -24,6 +24,6 @@ export const metadata: Metadata = {
       "Hubungi FstrzCode untuk konsultasi jasa pembuatan website profesional.",
   },
   alternates: {
-    canonical: "https://fstrzcode.my.id/contact",
+    canonical: "https://www.fstrzcode.my.id/contact",
   },
 };

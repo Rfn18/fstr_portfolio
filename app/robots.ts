@@ -7,6 +7,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: '*',
       allow: '/',
     },
-    sitemap: 'https://fstrzcode.my.id/sitemap.xml',
+    sitemap: 'https://www.fstrzcode.my.id/sitemap.xml',
   }
 }

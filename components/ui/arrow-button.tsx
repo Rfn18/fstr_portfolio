@@ -1,5 +1,4 @@
 "use client";
-import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { cn } from "@/lib/utils";
 import TextHover from "../animation/text-hover";

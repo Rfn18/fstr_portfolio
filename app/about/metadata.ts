@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     title: "Tentang Saya - Full-stack Developer & Software Engineer",
     description:
       "Mahasiswa Software Engineering yang fokus membangun solusi web full-stack, computer vision, dan aplikasi modern.",
-    url: "https://fstrzcode.my.id/about",
+    url: "https://www.fstrzcode.my.id/about",
     type: "profile",
     images: [
       {
@@ -35,6 +35,6 @@ export const metadata: Metadata = {
     images: ["/images/me-almet1.jpg"],
   },
   alternates: {
-    canonical: "https://fstrzcode.my.id/about",
+    canonical: "https://www.fstrzcode.my.id/about",
   },
 };

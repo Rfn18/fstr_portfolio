@@ -15,7 +15,7 @@ export default function Navbar() {
           <div className="flex items-center">
             <Image
               src="/images/logo.svg"
-              alt="Logo"
+              alt="FstrzCode Logo"
               width={50}
               height={50}
               className="rounded-full transition-[filter] duration-700 ease-in-out dark:invert"

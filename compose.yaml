@@ -1,0 +1,17 @@
+services:
+  portfolio:
+    build: .
+    container_name: fstr-portfolio
+    ports:
+      - "3000:3000"
+    volumes:
+      - .:/app
+      - node_modules:/app/node_modules
+      - next_cache:/app/.next
+    environment:
+      NODE_ENV: development
+    restart: unless-stopped
+
+volumes:
+  node_modules:
+  next_cache:

@@ -35,11 +35,12 @@ export default function MobileMenu() {
 
   useEffect(() => {
     if (open) {
-      setMagneticReady(false);
-      return;
+      const timer = setTimeout(() => setMagneticReady(false), 0);
+      return () => clearTimeout(timer);
+    } else {
+      const timer = setTimeout(() => setMagneticReady(true), 700);
+      return () => clearTimeout(timer);
     }
-    const t = setTimeout(() => setMagneticReady(true), 700);
-    return () => clearTimeout(t);
   }, [open]);
 
   const visible = scrolled || open;

@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { motion, type Variants } from "framer-motion";
 import { useLenis } from "lenis/react";
+import { useMounted } from "@/app/hooks/use-mounted";
 
 const words = [
   "Hello",
@@ -37,16 +38,13 @@ const STORAGE_KEY = "home-preloader-shown";
 
 export default function Preloader({ onComplete }: { onComplete: () => void }) {
   const [index, setIndex] = useState(0);
-  const [mounted, setMounted] = useState(false);
-  const [shouldPlay, setShouldPlay] = useState(false);
+  const mounted = useMounted();
   const [viewport, setViewport] = useState({ width: 0, height: 0 });
-  const decisionMade = useRef(false); // ← flag anti double-mount
+  const decisionMade = useRef(false);
+  const [shouldPlay, setShouldPlay] = useState(false);
   const lenis = useLenis();
 
-  // putuskan: main atau skip — HANYA SEKALI
   useEffect(() => {
-    setMounted(true);
-
     if (decisionMade.current) return;
     decisionMade.current = true;
 
@@ -59,7 +57,9 @@ export default function Preloader({ onComplete }: { onComplete: () => void }) {
     }
 
     sessionStorage.setItem(STORAGE_KEY, "1");
-    setShouldPlay(true);
+    
+    const timer = setTimeout(() => setShouldPlay(true), 0);
+    return () => clearTimeout(timer);
   }, [onComplete]);
 
   // ukur viewport

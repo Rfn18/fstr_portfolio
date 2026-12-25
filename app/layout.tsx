@@ -21,7 +21,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://fstrzcode.my.id"),
+  metadataBase: new URL("https://www.fstrzcode.my.id"),
   title: {
     default: "FstrzCode - Jasa Pembuatan Website Profesional & Web Development Indonesia",
     template: "%s | FstrzCode",
@@ -56,7 +56,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "id_ID",
-    url: "https://fstrzcode.my.id",
+    url: "https://www.fstrzcode.my.id",
     siteName: "FstrzCode",
     title: "FstrzCode - Jasa Pembuatan Website Profesional & Web Development Indonesia",
     description:
@@ -78,7 +78,7 @@ export const metadata: Metadata = {
     images: ["/images/og-image.jpg"],
   },
   alternates: {
-    canonical: "https://fstrzcode.my.id",
+    canonical: "https://www.fstrzcode.my.id",
   },
 };
 export default function RootLayout({

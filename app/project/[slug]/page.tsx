@@ -37,7 +37,7 @@ export async function generateMetadata({
     openGraph: {
       title: `${project.title} - ${project.category}`,
       description: project.desc,
-      url: `https://fstrzcode.my.id/project/${slug}`,
+      url: `https://www.fstrzcode.my.id/project/${slug}`,
       type: "article",
       images: [
         {
@@ -55,7 +55,7 @@ export async function generateMetadata({
       images: [project.images.main],
     },
     alternates: {
-      canonical: `https://fstrzcode.my.id/project/${slug}`,
+      canonical: `https://www.fstrzcode.my.id/project/${slug}`,
     },
   };
 }

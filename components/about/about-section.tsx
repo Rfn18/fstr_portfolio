@@ -69,7 +69,7 @@ export function AboutSectionSecond() {
           <div className="relative h-full w-full">
             <Image
               src="/images/me-sitting.jpg"
-              alt="Fasterino"
+              alt="Fasterino Rafael Vabiansyah - Full-stack Developer at work"
               fill
               priority
               quality={90}

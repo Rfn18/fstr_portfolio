@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useSyncExternalStore } from "react";
 
 const format = () =>
   new Intl.DateTimeFormat("en-US", {
@@ -9,14 +9,21 @@ const format = () =>
     timeZone: "Asia/Jakarta",
   }).format(new Date());
 
+let currentTime = "";
+
+const subscribe = (callback: () => void) => {
+  currentTime = format();
+  const id = setInterval(() => {
+    currentTime = format();
+    callback();
+  }, 30_000);
+  return () => clearInterval(id);
+};
+
+const getSnapshot = () => currentTime;
+const getServerSnapshot = () => "";
+
 export function LocalTime() {
-  const [time, setTime] = useState("");
-
-  useEffect(() => {
-    setTime(format());
-    const id = setInterval(() => setTime(format()), 30_000);
-    return () => clearInterval(id);
-  }, []);
-
+  const time = useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot);
   return <p className="text-sm">{time || "--:--"} UTC+7</p>;
 }

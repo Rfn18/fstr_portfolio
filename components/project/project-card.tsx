@@ -5,7 +5,6 @@ import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import HoverTitle from "./hover-title";
 import type { ProjectProps, MarqueeItemProps } from "@/props";
-import { useRouter } from "next/navigation";
 import { useTransitionCtx } from "@/app/_transition/TransitionProvider";
 
 export default function ProjectCard({
@@ -132,7 +131,7 @@ function MarqueeItem({
           src={image}
           fill
           sizes="200px"
-          alt={"/images/laptop.webp"}
+          alt={`${title} project thumbnail`}
           className="object-cover"
         />
       </div>

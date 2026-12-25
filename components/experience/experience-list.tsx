@@ -4,10 +4,7 @@ import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
 import { Container } from "../layout/container";
 import {
-  Map,
   LayoutTemplate,
-  Boxes,
-  Rocket,
   Code2,
   ScanFace,
   Server,
