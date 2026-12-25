@@ -1,6 +1,6 @@
 import { heroContent } from "@/data/hero";
 
-const BASE_URL = "https://fstrzcode.my.id";
+const BASE_URL = "https://www.fstrzcode.my.id";
 
 export function WebSiteSchema() {
   const schema = {
